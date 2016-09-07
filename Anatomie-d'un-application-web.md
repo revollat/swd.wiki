@@ -1,4 +1,4 @@
-# Anatomie d'un application web
+# URL
 
 ![](https://raw.githubusercontent.com/revollat/formation_secu/master/images/format_url.png)
 
@@ -21,4 +21,4 @@
 http://www.commentcamarche.net/contents/520-le-protocole-http
 
 On en est à la version 1.1, la version 2 est en cours de déploiement
-Petit mot sur HTTPS, les cookies, 
+_(Petit mot sur HTTPS, les cookies, )_
