@@ -68,6 +68,7 @@ Bien que de plus en plus d'applications légères basés sur HTML/CSS/JS puissen
 Pour ceux qui veulent rentrer dans les détails techniques de l'implémentation d'un navigateur :
 http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 
+* UI (user interface) c'est ce qui fait que vous allez préférer un navigateur plutot qu'un autre :)
 * Un parser (HTML, CSS) qui doit résoudre les ambiguités (balises mal fermés)
 * Interpreteur JS
 * Un moteur de rendu (implémentation des standards quelquesfois compliqués cf. IE)
@@ -76,3 +77,12 @@ http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 
 ![](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/layers.png)
 
+## Hyperlien
+
+```html
+<a href="?redir=/updates/update29.html">What's happening?</a>
+```
+Le navigateur fait la requete HTTP :
+```bash
+GET /news/8/?redir=/updates/update29.html HTTP/1.1
+```
