@@ -1,7 +1,35 @@
+# Internet 
+
+Inter-Net : Réseaux interconnectés, 40.000 opérateurs AS (Autonomous System)
+
+
+Si on coupe l'Internet en 2 on se retouve avec 2 réseau indépendant (comme le corail)
+* Pas de centre : on peut enlever n'importe quelle partie ça continue de marcher.
+* Evidemment vous ne pourrais alors plus accéder à certaine parties du réseau !
+
+Quand vous allumez votre "box" vous agrandissez le réseau Internet !
+
+
+n'importe quel point du réseau peut émettre et/ou réceptionner des données/paquets (Principe de neutralité du net, souvent débatu ces dernières années...)
+
+Sur le réseau vous êtes identifié à l'aide d'une adresse IP attribuée par l'IANA (comme un numéro de téléphone)
+
+Mais contrairement au réseau téléphonique, Internet est basé sur la "commutation de paquets" (IP)
+
+Analogie postale :)
+* si on peut écrire que 10 caractères sur une "lettre (numérotée)" il faut plusieurs "lettres" plusieurs paquets
+* Le Bureau de poste est un "routeur". Il y a des LAN (département géographique par exemple) et des WAN (monde entier, enfin là ou y'a la poste!)
+
+Niveau technique s'est basé sur TCP (Transmission Control Protocol) et IP (Internet Protocol).
+(peut etre voir les paquets d'une requete HTTP dans wireshark pour le fun)
+Le réseau Arpanet adopte le 1er janvier 1983 la suite de protocoles TCP/IP qui sera la base d'Internet.
+
+Petit mot sur le DNS : http://www.commentcamarche.net/contents/518-dns-systeme-de-noms-de-domaine
+
+
 # URL
 
 ![](https://raw.githubusercontent.com/revollat/formation_secu/master/images/format_url.png)
-
 
 1. Scheme: le protocole utilisé (http, https, ftp, data:, javascript:)
 2. Séparateur d'URL hierarchique.
@@ -11,8 +39,6 @@
 6. Chemin hierarchique
 7. Query string (utile coté serveur)
 8. Fragment (Utile coté client)
-
-***
 
 # HTTP(s)
 
