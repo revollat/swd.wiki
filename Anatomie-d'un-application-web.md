@@ -37,3 +37,27 @@ Vary: Accept-Encoding
 Content-Type: text/html
 
 ```
+
+# Paradigme Client/Serveur
+
+Typiquement pour une application web on a le serveur web et le navigateur.
+Different du mode P2P ou chaque noeud est à la fois client et serveur.
+
+# Coté serveur
+
+Au début de l'Internet du contenu statique est servi par un serveur web
+
+![](http://www.epingle.info/wp-content/uploads/2012/08/640px-First_Web_Server.jpg)
+
+Maintenant Entre la requete (query string, cookies, données postés) et la réponse généré il se passe beaucoup de choses : DataStore, API, ... et ça implique souvent de nombreux serveurs.
+
+## Technologies coté serveur:
+
+Langage de script : PHP, Python, Ruby
+Application server .NET, Java
+Webservers Apache, IIS, Nginx
+Databases RDBMS, NoSQL
+Autres composants backend : système de fichier, LDAP, webservices tiers, 
+
+# Coté client
+
