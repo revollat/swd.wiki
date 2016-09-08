@@ -1,11 +1,13 @@
 # Internet 
 
-Inter-Net : Réseaux interconnectés, 40.000 opérateurs AS (Autonomous System)
+Différence entre le "Web" et "Internet".
 
+Inter-Net : Réseaux interconnectés, 40.000 opérateurs AS (Autonomous System)
 
 Si on coupe l'Internet en 2 on se retouve avec 2 réseau indépendant (comme le corail)
 * Pas de centre : on peut enlever n'importe quelle partie ça continue de marcher.
 * Evidemment vous ne pourrais alors plus accéder à certaine parties du réseau !
+
 
 Quand vous allumez votre "box" vous agrandissez le réseau Internet !
 
@@ -22,7 +24,10 @@ Analogie postale :)
 
 Niveau technique s'est basé sur TCP (Transmission Control Protocol) et IP (Internet Protocol).
 (peut etre voir les paquets d'une requete HTTP dans wireshark pour le fun)
+
+
 Le réseau Arpanet adopte le 1er janvier 1983 la suite de protocoles TCP/IP qui sera la base d'Internet.
+
 
 Petit mot sur le DNS : http://www.commentcamarche.net/contents/518-dns-systeme-de-noms-de-domaine
 
@@ -168,3 +173,15 @@ Représentation abstraite du document HTML qui peut être manipulée à partir d
 
 ![](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/image015.png)
 
+
+# Le futur
+
+Les application web sont passées du stade monolithique sur un gros serveur, à la forme de micro-services distribué dans le "cloud" utilisant des technologies hétérogènes.
+
+les Web services (Dialogue entre machines plutôt qu'entre homme-machine) deviennent des briques métier importantes dans l'architecture d'une appli web :
+Au lieu de (re)développer constamment on se base sur l'expertise d'un provider tiers qui offre un service spécialisé accessible via le web/HTTP 
+API Google maps, foursqare, authentification twitter/FB, on peut interroger Wikipedia via une API, ...
+
+Le web tant à devenir une base de donnée structurée géante.
+
+Des nouveau paradigmes pour remplacer les technologies client/server et aller vers du P2P Distribué et décentralisé, résistant à la censure (IPFS par exemple)
