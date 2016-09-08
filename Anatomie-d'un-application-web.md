@@ -16,9 +16,10 @@
 ***
 
 
-# HTTP
+# HTTP(s)
 
 http://www.commentcamarche.net/contents/520-le-protocole-http
 
-On en est à la version 1.1, la version 2 est en cours de déploiement
-_(Petit mot sur HTTPS, les cookies, )_
+V1.1 actuellement, v2 en cours de déploiement.
+
+Voir requetes dans debugger navigateur
