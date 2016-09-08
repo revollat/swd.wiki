@@ -86,3 +86,25 @@ Le navigateur fait la requete HTTP :
 ```bash
 GET /news/8/?redir=/updates/update29.html HTTP/1.1
 ```
+
+## Forms
+
+```html
+<form action=”/secure/login.php?app=quotations” method=”post”>
+username: <input type=”text” name=”username”><br>
+password: <input type=”password” name=”password”>
+<input type=”hidden” name=”redir” value=”/secure/home.php”>
+<input type=”submit” name=”submit” value=”log in”>
+</form>
+```
+
+
+```bash
+POST /secure/login.php?app=quotations HTTP/1.1
+Host: wahh-app.com
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 39
+Cookie: SESS=GTnrpx2ss2tSWSnhXJGyG0LJ47MXRsjcFM6Bd
+
+username=daf&password=foo&redir=/secure/home.php&submit=log+in
+```
