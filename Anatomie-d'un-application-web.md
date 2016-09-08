@@ -53,11 +53,11 @@ Maintenant Entre la requete (query string, cookies, données postés) et la rép
 
 ## Technologies coté serveur:
 
-Langage de script : PHP, Python, Ruby
-Application server .NET, Java
-Webservers Apache, IIS, Nginx
-Databases RDBMS, NoSQL
-Autres composants backend : système de fichier, LDAP, webservices tiers, 
+* Langage de script : PHP, Python, Ruby
+* Application server .NET, Java
+* Webservers Apache, IIS, Nginx
+* Databases RDBMS, NoSQL
+* Autres composants backend : système de fichier, LDAP, webservices tiers, 
 
 # Coté client
 
@@ -108,3 +108,14 @@ Cookie: SESS=GTnrpx2ss2tSWSnhXJGyG0LJ47MXRsjcFM6Bd
 
 username=daf&password=foo&redir=/secure/home.php&submit=log+in
 ```
+
+## Javascript
+
+Cas d'utilisation possible (non exhaustif)
+
+* Valider (coté client) les entrées d'un formulaire. Attention , cette validation doit également être effectuée coté serveur.
+* Expérience utilisateur, Ergonomie, cf par exemple les composants JS de Bootstrap ou Foundation
+* Interrogation / manipulation du DOM (Document Object Model)
+* Requêtes asynchrones (Ajax)
+* Faire des jeux dans un navigateur http://phaser.io/ :)
+* ...
