@@ -16,10 +16,10 @@
 
 # HTTP(s)
 
-Basé sur TCP/IP
 http://www.commentcamarche.net/contents/520-le-protocole-http
 V1.1 actuellement, v2 en cours de déploiement.
 Voir requetes dans debugger navigateur (tests avec https://httpbin.org/)
+Basé sur TCP/IP (voir paquets d'une requete HTTP, dire un mot sur le DNS)
 
 ```bash
 $ nc www.perdu.com 80
