@@ -19,7 +19,7 @@
 Basé sur TCP/IP
 http://www.commentcamarche.net/contents/520-le-protocole-http
 V1.1 actuellement, v2 en cours de déploiement.
-Voir requetes dans debugger navigateur
+Voir requetes dans debugger navigateur (tests avec https://httpbin.org/)
 
 ```bash
 $ nc www.perdu.com 80
@@ -61,3 +61,15 @@ Autres composants backend : système de fichier, LDAP, webservices tiers,
 
 # Coté client
 
+## Le navigateur
+
+Bien que de plus en plus d'applications légères basés sur HTML/CSS/JS puissent tourner nativement en dehors d'un navigateur (Github Electron, Phonegap pour les smartphone), y'a meme des interface pour telephone moble entièrement faite avec des techno web (cf. Firefox OS)
+
+Pour ceux qui veulent rentrer dans les détails techniques de l'implémentation d'un navigateur :
+http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
+
+* Un parser (HTML, CSS) qui doit résoudre les ambiguités (balises mal fermés)
+* Interpreteur JS
+* Un moteur de rendu (implémentation des standards quelquesfois compliqués cf. IE)
+* Implémentation réseau / protocole HTT¨P
+* Stockage de données : cache, cookies
