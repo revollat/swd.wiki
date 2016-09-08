@@ -123,8 +123,7 @@ Cas d'utilisation possible (non exhaustif)
 
 ## DOM
 
-Représentation abstraite du document HTML qui peut être manipulée à partir de l'API (exemples et exercice avec la console javascript).
-Le parseur DOM est critique pour la sécurité (failles XSS notemment)
+Représentation abstraite du document HTML qui peut être manipulée à partir de l'API (exemples et exercice avec la console javascript).Le parseur DOM est critique pour la sécurité (failles XSS notemment)
 
 ```html
 <html>
