@@ -73,3 +73,6 @@ http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/
 * Un moteur de rendu (implémentation des standards quelquesfois compliqués cf. IE)
 * Implémentation réseau / protocole HTT¨P
 * Stockage de données : cache, cookies
+
+![](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/layers.png)
+
