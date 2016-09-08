@@ -119,3 +119,22 @@ Cas d'utilisation possible (non exhaustif)
 * Requêtes asynchrones (Ajax)
 * Faire des jeux dans un navigateur http://phaser.io/ :)
 * ...
+
+
+## DOM
+
+Représentation abstraite du document HTML qui peut être manipulée à partir de l'API (exemples et exercice avec la console javascript).
+Le parseur DOM est critique pour la sécurité (failles XSS notemment)
+
+```html
+<html>
+  <body>
+    <p>
+      Hello World
+    </p>
+    <div> <img src="example.png"/></div>
+  </body>
+</html>
+```
+
+![](http://www.html5rocks.com/en/tutorials/internals/howbrowserswork/image015.png)
